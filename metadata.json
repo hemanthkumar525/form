@@ -1,0 +1,7 @@
+{
+  "name": "InstaShortlist AI",
+  "description": "A Typeform-style interactive form builder with AI generation, voice feedback capabilities, and real-time insights.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
